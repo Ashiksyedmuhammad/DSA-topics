@@ -1,0 +1,1 @@
+const str = "huhjh hhhhhw9d9diw0   dhijiojdoisjdjjijiji";
